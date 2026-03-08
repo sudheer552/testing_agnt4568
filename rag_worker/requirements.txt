@@ -1,0 +1,7 @@
+sqlalchemy==2.0.21
+pymysql==1.1.0
+qdrant-client
+mcp>=1.0.0
+python-dateutil
+requests==2.31.0
+apscheduler==3.10.4
